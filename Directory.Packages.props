@@ -39,7 +39,7 @@
     <PackageVersion Include="PropertyChanging.Fody" Version="1.31.0" />
     <PackageVersion Include="Publicize.Fody" Version="1.8.0" />
     <PackageVersion Include="Resourcer.Fody" Version="1.8.1" />
-    <PackageVersion Include="Serilog" Version="4.4.0" />
+    <PackageVersion Include="Serilog" Version="4.4.1" />
     <PackageVersion Include="Substitute.Fody" Version="1.7.0" />
     <PackageVersion Include="Throttle.Fody" Version="1.7.0" />
     <PackageVersion Include="TomsToolbox.Wpf" Version="2.26.1" />
